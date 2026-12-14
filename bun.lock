@@ -7346,6 +7346,19 @@
         "vitest": "5.0.5",
       },
     },
+    "packages/pieces/community/pipeworx": {
+      "name": "@activepieces/piece-pipeworx",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+      },
+    },
     "packages/pieces/community/placid": {
       "name": "@activepieces/piece-placid",
       "version": "0.2.5",
@@ -12702,6 +12715,8 @@
     "@activepieces/piece-pinterest": ["@activepieces/piece-pinterest@workspace:packages/pieces/community/pinterest"],
 
     "@activepieces/piece-pipedrive": ["@activepieces/piece-pipedrive@workspace:packages/pieces/community/pipedrive"],
+
+    "@activepieces/piece-pipeworx": ["@activepieces/piece-pipeworx@workspace:packages/pieces/community/pipeworx"],
 
     "@activepieces/piece-placid": ["@activepieces/piece-placid@workspace:packages/pieces/community/placid"],
 
